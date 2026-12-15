@@ -1,0 +1,409 @@
+# Python - 100 Topics With Detail + Code
+
+1. Print
+   - Screen par kuch dikhane ke liye hota hai.
+   - Code: print("Hello Manas")
+
+2. Variables
+   - Data ko naam deke store karne ke liye.
+   - Code: name = "Manas"
+
+3. Data Types - Kaun Kaun Se Hote Hai
+   - int - Poora Number - Code: age = 20
+   - float - Point wala Number - Code: price = 99.99
+   - str - Text / Naam - Code: name = "Manas"
+   - bool - True / False - Code: is_pass = True
+   - list - Bahut saara data - Code: fruits = ["Apple", "Mango"]
+   - tuple - Badal nahi sakte - Code: t = (1, 2, 3)
+   - set - Bina duplicate ke - Code: s = {1, 2, 3}
+   - dict - Naam aur Value ka joda - Code: student = {"name": "Manas", "age": 20}
+   - NoneType - Kuch nahi hai - Code: x = None
+   - complex - Maths wala - Code: c = 2 + 3j
+
+4. Input
+   - User se kuch lene ke liye.
+   - Code: name = input("Naam likho: ")
+
+5. Type Conversion
+   - Ek type ko dusre type me badalna.
+   - Code: int("10")
+
+6. Arithmetic
+   - Jod, Ghatana, Guna, Bhag karne ke liye.
+   - Code: print(10 + 5)
+
+7. Comparison
+   - Do cheezo ko compare karne ke liye.
+   - Code: print(10 > 5)
+
+8. Logical
+   - And, Or, Not se condition jodne ke liye.
+   - Code: print(True and False)
+
+9. If
+   - Agar condition sahi hai to chalega.
+   - Code: if age >= 18: print("Adult")
+
+10. If-Else
+    - Agar sahi to ye, nahi to wo.
+    - Code: if a > b: print("A") else: print("B")
+
+11. Elif
+    - Bahut saari condition check karne ke liye.
+    - Code: if a==1: print("One") elif a==2: print("Two")
+
+12. Nested If
+    - If ke andar If lagana.
+    - Code: if a>0: if a<10: print("Small")
+
+13. For Loop
+    - Ek kaam baar-baar karne ke liye.
+    - Code: for i in range(5): print(i)
+
+14. While Loop
+    - Jab tak condition sahi hai tab tak chalega.
+    - Code: i=1 while i<=5: print(i) i+=1
+
+15. Break
+    - Loop ko beech me rokne ke liye.
+    - Code: for i in range(10): if i==3: break
+
+16. Continue
+    - Ek baar ko chhod ke aage badhne ke liye.
+    - Code: for i in range(5): if i==2: continue
+
+17. Pass
+    - Khali jagah chhodne ke liye, error na aaye.
+    - Code: if True: pass
+
+18. List Create
+    - Bahut saara data ek list me rakhna.
+    - Code: fruits = ["Apple","Mango"]
+
+19. List Index
+    - List me se kisi ek ko nikalna.
+    - Code: print(fruits[0])
+
+20. List Append
+    - List me naya item jodna.
+    - Code: fruits.append("Banana")
+
+21. List Remove
+    - List se koi item hatana.
+    - Code: fruits.remove("Apple")
+
+22. List Sort
+    - List ko A-Z ya chhota-bada karna.
+    - Code: fruits.sort()
+
+23. List Len
+    - List me kitne item hai ye ginna.
+    - Code: print(len(fruits))
+
+24. List Slicing
+    - List ka ek hissa nikalna.
+    - Code: print(fruits[0:2])
+
+25. Tuple
+    - List jaisa hi, par badal nahi sakte.
+    - Code: t = (1,2,3)
+
+26. Tuple Access
+    - Tuple me se value nikalna.
+    - Code: print(t[0])
+
+27. Set
+    - Bina duplicate ke data rakhna.
+    - Code: s = {1,2,3}
+
+28. Set Add
+    - Set me naya item jodna.
+    - Code: s.add(4)
+
+29. Dictionary
+    - Naam aur Value ka joda rakhna.
+    - Code: d = {"name":"Manas"}
+
+30. Dict Access
+    - Dictionary se value nikalna.
+    - Code: print(d["name"])
+
+31. Dict Add
+    - Dictionary me naya joda jodna.
+    - Code: d["age"] = 20
+
+32. Dict Keys
+    - Saare naam dekhna.
+    - Code: print(d.keys())
+
+33. Dict Values
+    - Saari value dekhna.
+    - Code: print(d.values())
+
+34. String Upper
+    - Text ko bada karne ke liye.
+    - Code: "manas".upper()
+
+35. String Lower
+    - Text ko chhota karne ke liye.
+    - Code: "MANAS".lower()
+
+36. String Replace
+    - Text ke andar kuch badalna.
+    - Code: "Hi".replace("Hi","Hello")
+
+37. String Split
+    - Text ko tod ke list banana.
+    - Code: "a,b".split(",")
+
+38. String Join
+    - List ko jod ke text banana.
+    - Code: ",".join(["a","b"])
+
+39. String Len
+    - Text me kitne letter hai.
+    - Code: len("Manas")
+
+40. String Format
+    - Text ke andar variable dalna.
+    - Code: f"My name is {name}"
+
+41. Function
+    - Ek kaam ko naam deke baar-baar use karna.
+    - Code: def hello(): print("Hi")
+
+42. Function Call
+    - Function ko chalana.
+    - Code: hello()
+
+43. Function Parameter
+    - Function ko bahar se value dena.
+    - Code: def add(a,b): return a+b
+
+44. Return
+    - Function se jawab wapas bhejna.
+    - Code: def get(): return 10
+
+45. Default Parameter
+    - Agar value na mile to pehle se rakhi value.
+    - Code: def hi(name="Manas"): print(name)
+
+46. Lambda
+    - Chhota ek line wala function.
+    - Code: add = lambda a,b: a+b
+
+47. Recursion
+    - Function ka khud ko hi bulana.
+    - Code: def fact(n): return 1 if n==1 else n*fact(n-1)
+
+48. Global Variable
+    - Poore program me chalne wala variable.
+    - Code: x=10 def f(): global x
+
+49. Local Variable
+    - Sirf function ke andar chalne wala.
+    - Code: def f(): y=5
+
+50. Math Module
+    - Ganit wale kaam ke liye.
+    - Code: import math print(math.sqrt(16))
+
+51. Random Module
+    - Random number nikalne ke liye.
+    - Code: import random print(random.randint(1,10))
+
+52. DateTime
+    - Date aur Time nikalne ke liye.
+    - Code: import datetime print(datetime.datetime.now())
+
+53. Try-Except
+    - Error aaye to program na ruke.
+    - Code: try: print(10/0) except: print("Error")
+
+54. Finally
+    - Error aaye ya na aaye, ye to chalega hi.
+    - Code: try: print(1) finally: print("Done")
+
+55. Raise Error
+    - Khud se error bhejna.
+    - Code: raise ValueError("Galat")
+
+56. File Write
+    - Nayi file banana aur likhna.
+    - Code: open("a.txt","w").write("Hi")
+
+57. File Read
+    - File ko padhna.
+    - Code: open("a.txt","r").read()
+
+58. File Append
+    - File me aur likhna, purana na mitana.
+    - Code: open("a.txt","a").write("New")
+
+59. With Open
+    - File ko safe tarike se kholna.
+    - Code: with open("a.txt") as f: print(f.read())
+
+60. List Comprehension
+    - Ek line me list banana.
+    - Code: [x*2 for x in range(5)]
+
+61. Dict Comprehension
+    - Ek line me dictionary banana.
+    - Code: {x:x*x for x in range(5)}
+
+62. Enumerate
+    - List ke saath number bhi chahiye to.
+    - Code: for i,v in enumerate(["a","b"]): print(i,v)
+
+63. Zip
+    - Do list ko ek saath jodna.
+    - Code: list(zip([1,2],[3,4]))
+
+64. Map
+    - Har item pe ek hi kaam karna.
+    - Code: list(map(lambda x: x*2, [1,2]))
+
+65. Filter
+    - Sirf sahi wale item ko chhunna.
+    - Code: list(filter(lambda x: x>2, [1,3,5]))
+
+66. Sorted
+    - List ko sort karke nayi list dena.
+    - Code: sorted([3,1,2])
+
+67. Reversed
+    - List ko ulta karna.
+    - Code: list(reversed([1,2,3]))
+
+68. Sum
+    - Saare number ka jod.
+    - Code: sum([1,2,3])
+
+69. Max
+    - Sabse bada number.
+    - Code: max([1,5,2])
+
+70. Min
+    - Sabse chhota number.
+    - Code: min([1,5,2])
+
+71. Class
+    - Ek design banana, jisse bahut object banenge.
+    - Code: class Student: pass
+
+72. Object
+    - Class se bana hua asli item.
+    - Code: s = Student()
+
+73. Constructor
+    - Object bante hi chalne wala function.
+    - Code: def __init__(self,name): self.name=name
+
+74. Method
+    - Class ke andar wala function.
+    - Code: def show(self): print(self.name)
+
+75. Inheritance
+    - Ek class ki cheez dusri class ko dena.
+    - Code: class Child(Parent): pass
+
+76. Polymorphism
+    - Ek naam, alag-alag kaam.
+    - Code: def show(): print("A")
+
+77. Encapsulation
+    - Data ko chhupake rakhna.
+    - Code: self.__age = 20
+
+78. Modules
+    - Dusri file ka code use karna.
+    - Code: import os
+
+79. Packages
+    - Bahut saare module ka dabba.
+    - Code: from mymodule import hello
+
+80. Pip Install
+    - Bahar se library laana.
+    - Code: pip install pandas
+
+81. Pandas Series
+    - Ek column wala data.
+    - Code: import pandas as pd pd.Series([1,2])
+
+82. Pandas DataFrame
+    - Table jaisa data.
+    - Code: pd.DataFrame({"a":[1,2]})
+
+83. Pandas Read CSV
+    - CSV file ko padhna.
+    - Code: pd.read_csv("sales.csv")
+
+84. Pandas Head
+    - Shuru ke 5 row dekhna.
+    - Code: df.head()
+
+85. Pandas Describe
+    - Data ka poora hisaab dekhna.
+    - Code: df.describe()
+
+86. NumPy Array
+    - Number ki list, fast calculation ke liye.
+    - Code: import numpy as np np.array([1,2])
+
+87. NumPy Mean
+    - Number ka average nikalna.
+    - Code: np.mean([1,2,3])
+
+88. Matplotlib Plot
+    - Line wala graph banana.
+    - Code: import matplotlib.pyplot as plt plt.plot([1,2],[3,4]) plt.show()
+
+89. Matplotlib Bar
+    - Dande wala graph banana.
+    - Code: plt.bar(["A","B"],[10,20])
+
+90. JSON Load
+    - JSON file ko padhna.
+    - Code: import json json.load(open("a.json"))
+
+91. JSON Dump
+    - Data ko JSON file me likhna.
+    - Code: json.dump({"a":1}, open("a.json","w"))
+
+92. OS List
+    - Folder me kya-kya hai dekhna.
+    - Code: import os os.listdir()
+
+93. OS Path
+    - File hai ya nahi check karna.
+    - Code: os.path.exists("a.txt")
+
+94. Time Sleep
+    - Program ko thodi der rokna.
+    - Code: import time time.sleep(2)
+
+95. Calculator Project
+    - Jod-Ghatana wala project.
+    - Code: print(10+20)
+
+96. To-Do List Project
+    - Kaam ki list banane wala project.
+    - Code: tasks = [] tasks.append("Study")
+
+97. Hostel Management
+    - Hostel ke student ka hisaab.
+    - Code: hostel = {"101":"Manas"}
+
+98. Sales Analysis
+    - Sales ka data dekh ke total nikalna.
+    - Code: df = pd.read_csv("sales.csv") print(df["Amount"].sum())
+
+99. API Request
+    - Internet se data laana.
+    - Code: import requests requests.get("https://api.com")
+
+100. Final Project
+    - Hostel + Sales dono ka project.
+    - Code: Hostel + Sales Dashboard in Python
